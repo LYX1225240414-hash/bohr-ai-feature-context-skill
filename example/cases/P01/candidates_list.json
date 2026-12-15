@@ -1,0 +1,15 @@
+{
+  "case_id": "P01",
+  "type": "public development sample (self-authored synthetic material)",
+  "candidates": [
+    {"candidate_id": "P01-1", "anchor_text": "值得注意的是", "feature_hint": "强调式过渡语"},
+    {"candidate_id": "P01-2", "anchor_text": "首先", "feature_hint": "编号结构/顺序词"},
+    {"candidate_id": "P01-3", "anchor_text": "其次", "feature_hint": "编号结构/顺序词"},
+    {"candidate_id": "P01-4", "anchor_text": "最后", "feature_hint": "编号结构/顺序词"},
+    {"candidate_id": "P01-5", "anchor_text": "与既有工作相比，本方法具有显著优势并且表现更加优异", "feature_hint": "比较句+强调语"},
+    {"candidate_id": "P01-6", "anchor_text": "不能外推到跨语言调用", "feature_hint": "否定句"},
+    {"candidate_id": "P01-7", "anchor_text": "众所周知，代码质量是一个非常重要的问题", "feature_hint": "套话+强调语"},
+    {"candidate_id": "P01-8", "anchor_text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性", "feature_hint": "总结连接+强调语"},
+    {"candidate_id": "P01-9", "anchor_text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值", "feature_hint": "定义句"}
+  ]
+}
