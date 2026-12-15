@@ -1,0 +1,94 @@
+{
+  "case_id": "P01",
+  "docx_file": "P01.docx",
+  "paragraphs_total": 12,
+  "highlights_total": 9,
+  "count": 9,
+  "candidates": [
+    {
+      "candidate_id": "P01-1",
+      "anchor_text": "值得注意的是",
+      "paragraph_index": 2,
+      "start": 27,
+      "end": 33,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-2",
+      "anchor_text": "首先",
+      "paragraph_index": 3,
+      "start": 0,
+      "end": 2,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-3",
+      "anchor_text": "其次",
+      "paragraph_index": 3,
+      "start": 28,
+      "end": 30,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-4",
+      "anchor_text": "最后",
+      "paragraph_index": 3,
+      "start": 51,
+      "end": 53,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-5",
+      "anchor_text": "与既有工作相比，本方法具有显著优势并且表现更加优异",
+      "paragraph_index": 4,
+      "start": 0,
+      "end": 25,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-6",
+      "anchor_text": "不能外推到跨语言调用",
+      "paragraph_index": 5,
+      "start": 41,
+      "end": 51,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-7",
+      "anchor_text": "众所周知，代码质量是一个非常重要的问题",
+      "paragraph_index": 6,
+      "start": 0,
+      "end": 19,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-8",
+      "anchor_text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性",
+      "paragraph_index": 8,
+      "start": 0,
+      "end": 30,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    },
+    {
+      "candidate_id": "P01-9",
+      "anchor_text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+      "paragraph_index": 9,
+      "start": 0,
+      "end": 52,
+      "highlighted": true,
+      "matched_by": "anchor_text"
+    }
+  ],
+  "unmatched": [],
+  "source_files": [
+    "candidates_list.json"
+  ]
+}
