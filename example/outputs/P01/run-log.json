@@ -1,0 +1,101 @@
+{
+  "case_id": "P01",
+  "schema_version": "1.0",
+  "tool": "build_case.py",
+  "status": "ok",
+  "exit_code": 0,
+  "python": "3.13",
+  "network": false,
+  "clock": false,
+  "random": false,
+  "inputs": [
+    {
+      "role": "doc",
+      "name": "doc.json",
+      "sha256": "74462951eab8c54f3a691de7741aaeb2f54cc3ea26423bd0e004ce528a171f7c"
+    },
+    {
+      "role": "candidates",
+      "name": "candidates.auto.json",
+      "sha256": "665cecd8b2550db18d6fba3cd0eb27371028458dbaebce67815eeb10d9967c98"
+    },
+    {
+      "role": "judgments",
+      "name": "judgments.json",
+      "sha256": "9e765777d5178e570f11c37ab68bbcb53e51e65978d1287afe711e66845c060a"
+    },
+    {
+      "role": "scope_hint",
+      "name": "scope_hint.txt",
+      "sha256": "81a04b21ed18b5c672b5d86742eb94e7d12698de67831c05c47e554f9d936d4e"
+    }
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "name": "validate",
+      "rc": 0
+    },
+    {
+      "step": 2,
+      "name": "evidence_anchor",
+      "rc": 0
+    },
+    {
+      "step": 3,
+      "name": "assemble",
+      "rc": 0
+    },
+    {
+      "step": 4,
+      "name": "manifest",
+      "rc": 0
+    }
+  ],
+  "counts": {
+    "candidates_total": 9,
+    "judgments": 9,
+    "decisions_revise": 3,
+    "decisions_keep": 6,
+    "evidence_rows": 9,
+    "evidence_verified": 9,
+    "evidence_dangling": 0,
+    "issues": 0,
+    "paragraphs_total": 12,
+    "highlights_total": 9,
+    "artifacts": 8
+  },
+  "issues": [],
+  "artifacts": [
+    {
+      "name": "candidates.json",
+      "sha256": "fd8354d404e8c0e2f06294396e2d972e4b26111bf449f344c53691c2b66483d3",
+      "bytes": 2376
+    },
+    {
+      "name": "evidence.json",
+      "sha256": "b34b9dae9144cef8324a8b2090d59ba772f43fc905375a1b552990fa0c073971",
+      "bytes": 5019
+    },
+    {
+      "name": "judgments.json",
+      "sha256": "df31b26098925db41789ab2295c92570b1c192e241caec6d09618fddc090a6a3",
+      "bytes": 9999
+    },
+    {
+      "name": "report.md",
+      "sha256": "5121d866d3cb1d8de3a5b5323c51eae0dedb285e6470ef49cb3c1441421a0aab",
+      "bytes": 6262
+    },
+    {
+      "name": "result.json",
+      "sha256": "85c51f96896a397881fed6ec385c7165f98511f8ec2d120753e6da8ef86299c3",
+      "bytes": 28323
+    },
+    {
+      "name": "scope.json",
+      "sha256": "11f95d5f5080b9c1c001295a2c2d646265742950cdc532782e0e41c8889d24aa",
+      "bytes": 1813
+    }
+  ]
+}
