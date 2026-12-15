@@ -1,0 +1,42 @@
+{
+  "case_id": "P01",
+  "schema_version": "1.0",
+  "file_count": 7,
+  "files": [
+    {
+      "name": "candidates.json",
+      "sha256": "fd8354d404e8c0e2f06294396e2d972e4b26111bf449f344c53691c2b66483d3",
+      "bytes": 2376
+    },
+    {
+      "name": "evidence.json",
+      "sha256": "b34b9dae9144cef8324a8b2090d59ba772f43fc905375a1b552990fa0c073971",
+      "bytes": 5019
+    },
+    {
+      "name": "judgments.json",
+      "sha256": "df31b26098925db41789ab2295c92570b1c192e241caec6d09618fddc090a6a3",
+      "bytes": 9999
+    },
+    {
+      "name": "report.md",
+      "sha256": "5121d866d3cb1d8de3a5b5323c51eae0dedb285e6470ef49cb3c1441421a0aab",
+      "bytes": 6262
+    },
+    {
+      "name": "result.json",
+      "sha256": "85c51f96896a397881fed6ec385c7165f98511f8ec2d120753e6da8ef86299c3",
+      "bytes": 28323
+    },
+    {
+      "name": "run-log.json",
+      "sha256": "332356e05daa52d8c220f5ccb5fbc6d1e035811d75280279cd3729ed4dec9eae",
+      "bytes": 2337
+    },
+    {
+      "name": "scope.json",
+      "sha256": "11f95d5f5080b9c1c001295a2c2d646265742950cdc532782e0e41c8889d24aa",
+      "bytes": 1813
+    }
+  ]
+}
