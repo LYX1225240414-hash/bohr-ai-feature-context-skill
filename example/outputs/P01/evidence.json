@@ -1,0 +1,171 @@
+{
+  "case_id": "P01",
+  "count": 9,
+  "dangling": 0,
+  "anchors": [
+    {
+      "candidate_id": "P01-1",
+      "claim": "证据边界",
+      "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+      "paragraph_index": 2,
+      "start": 27,
+      "end": 72,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-2",
+      "claim": "方法步骤",
+      "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+      "paragraph_index": 3,
+      "start": 0,
+      "end": 27,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-3",
+      "claim": "方法步骤",
+      "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+      "paragraph_index": 3,
+      "start": 28,
+      "end": 50,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-4",
+      "claim": "方法步骤",
+      "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+      "paragraph_index": 3,
+      "start": 51,
+      "end": 73,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-5",
+      "claim": "空洞比较",
+      "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+      "paragraph_index": 4,
+      "start": 0,
+      "end": 26,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-6",
+      "claim": "否定限定",
+      "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+      "paragraph_index": 5,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-7",
+      "claim": "无信息套话",
+      "quote": "众所周知，代码质量是一个非常重要的问题。",
+      "paragraph_index": 6,
+      "start": 0,
+      "end": 20,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-8",
+      "claim": "空泛强调",
+      "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+      "paragraph_index": 8,
+      "start": 0,
+      "end": 31,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-9",
+      "claim": "定义",
+      "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+      "paragraph_index": 9,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    }
+  ],
+  "rows": [
+    {
+      "candidate_id": "P01-1",
+      "claim": "证据边界",
+      "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+      "paragraph_index": 2,
+      "start": 27,
+      "end": 72,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-2",
+      "claim": "方法步骤",
+      "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+      "paragraph_index": 3,
+      "start": 0,
+      "end": 27,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-3",
+      "claim": "方法步骤",
+      "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+      "paragraph_index": 3,
+      "start": 28,
+      "end": 50,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-4",
+      "claim": "方法步骤",
+      "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+      "paragraph_index": 3,
+      "start": 51,
+      "end": 73,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-5",
+      "claim": "空洞比较",
+      "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+      "paragraph_index": 4,
+      "start": 0,
+      "end": 26,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-6",
+      "claim": "否定限定",
+      "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+      "paragraph_index": 5,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-7",
+      "claim": "无信息套话",
+      "quote": "众所周知，代码质量是一个非常重要的问题。",
+      "paragraph_index": 6,
+      "start": 0,
+      "end": 20,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-8",
+      "claim": "空泛强调",
+      "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+      "paragraph_index": 8,
+      "start": 0,
+      "end": 31,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-9",
+      "claim": "定义",
+      "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+      "paragraph_index": 9,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    }
+  ]
+}
