@@ -1,0 +1,157 @@
+{
+  "docx": "P01.docx",
+  "docx_path": null,
+  "paragraph_count": 12,
+  "highlight_count": 9,
+  "text_chars": 507,
+  "paragraphs": [
+    {
+      "index": 1,
+      "style": "",
+      "numbered": false,
+      "text": "一、研究背景与问题",
+      "highlighted_spans": []
+    },
+    {
+      "index": 2,
+      "style": "",
+      "numbered": false,
+      "text": "近年来，预训练语言模型在代码生成任务上取得了明显进展。值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+      "highlighted_spans": [
+        {
+          "text": "值得注意的是",
+          "start": 27,
+          "end": 33,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "",
+      "numbered": false,
+      "text": "首先，我们构建包含 1,200 个真实科研仓库的评测集；其次，标注跨文件依赖与单元测试结果的对应关系；最后，按仓库规模与编程语言分层报告基线性能。",
+      "highlighted_spans": [
+        {
+          "text": "首先",
+          "start": 0,
+          "end": 2,
+          "color": "yellow"
+        },
+        {
+          "text": "其次",
+          "start": 28,
+          "end": 30,
+          "color": "yellow"
+        },
+        {
+          "text": "最后",
+          "start": 51,
+          "end": 53,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "",
+      "numbered": false,
+      "text": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+      "highlighted_spans": [
+        {
+          "text": "与既有工作相比，本方法具有显著优势并且表现更加优异",
+          "start": 0,
+          "end": 25,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "",
+      "numbered": false,
+      "text": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+      "highlighted_spans": [
+        {
+          "text": "不能外推到跨语言调用",
+          "start": 41,
+          "end": 51,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "",
+      "numbered": false,
+      "text": "众所周知，代码质量是一个非常重要的问题。",
+      "highlighted_spans": [
+        {
+          "text": "众所周知，代码质量是一个非常重要的问题",
+          "start": 0,
+          "end": 19,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "",
+      "numbered": false,
+      "text": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+      "highlighted_spans": []
+    },
+    {
+      "index": 8,
+      "style": "",
+      "numbered": false,
+      "text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+      "highlighted_spans": [
+        {
+          "text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性",
+          "start": 0,
+          "end": 30,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "",
+      "numbered": false,
+      "text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值。",
+      "highlighted_spans": [
+        {
+          "text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+          "start": 0,
+          "end": 52,
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "style": "",
+      "numbered": false,
+      "text": "四、研究计划与时间安排",
+      "highlighted_spans": []
+    },
+    {
+      "index": 11,
+      "style": "",
+      "numbered": false,
+      "text": "项目计划在 12 个月内完成：第 1—4 月完成数据构建与标注，第 5—8 月完成方法实现与消融实验，第 9—12 月完成论文撰写与开源发布。",
+      "highlighted_spans": []
+    },
+    {
+      "index": 12,
+      "style": "",
+      "numbered": false,
+      "text": "综上，本研究面向真实科研仓库的代码生成评测开展系统测量与方法验证。",
+      "highlighted_spans": []
+    }
+  ],
+  "docx_candidates": [
+    "P01.docx"
+  ]
+}
