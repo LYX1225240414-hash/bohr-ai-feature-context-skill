@@ -1,0 +1,631 @@
+{
+  "case_id": "P01",
+  "result": {
+    "policy": "form_hit_not_equal_edit_problem",
+    "judgments": [
+      {
+        "candidate_id": "P01-1",
+        "paragraph_index": 2,
+        "anchor_text": "值得注意的是",
+        "feature_type": "transition",
+        "observed_feature": "强调式过渡语“值得注意的是”引出一个具体研究缺口",
+        "decision": "应保留",
+        "context_function": "证据边界",
+        "evidence": {
+          "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+          "paragraph_index": 2,
+          "start": 27,
+          "end": 72,
+          "verified": true,
+          "context_quote": "近年来，预训练语言模型在代码生成任务上取得了明显进展。",
+          "context_paragraph_index": 2
+        },
+        "protected_info": "研究缺口的事实陈述：现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖缺乏系统测量。",
+        "handling_direction": "原样保留，不删除过渡语，不弱化该研究缺口表述。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-2",
+        "paragraph_index": 3,
+        "anchor_text": "首先",
+        "feature_type": "enumeration",
+        "observed_feature": "顺序编号词“首先”引出评测集构建这一真实实验步骤",
+        "decision": "应保留",
+        "context_function": "方法步骤",
+        "evidence": {
+          "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+          "paragraph_index": 3,
+          "start": 0,
+          "end": 27,
+          "verified": true,
+          "context_quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+          "context_paragraph_index": 3
+        },
+        "protected_info": "实验第一步（构建 1,200 个真实科研仓库的评测集）及其在三个步骤中的先后顺序。",
+        "handling_direction": "原样保留顺序词与数值 1,200，不合并、不调换步骤顺序。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-3",
+        "paragraph_index": 3,
+        "anchor_text": "其次",
+        "feature_type": "enumeration",
+        "observed_feature": "顺序编号词“其次”连接第二步标注任务",
+        "decision": "应保留",
+        "context_function": "方法步骤",
+        "evidence": {
+          "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+          "paragraph_index": 3,
+          "start": 28,
+          "end": 50,
+          "verified": true,
+          "context_quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+          "context_paragraph_index": 3
+        },
+        "protected_info": "实验第二步（标注跨文件依赖与单元测试结果的对应关系）及其顺序位置。",
+        "handling_direction": "原样保留顺序词与步骤内容，不改写为并列句。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-4",
+        "paragraph_index": 3,
+        "anchor_text": "最后",
+        "feature_type": "enumeration",
+        "observed_feature": "顺序编号词“最后”引出第三步分层报告",
+        "decision": "应保留",
+        "context_function": "方法步骤",
+        "evidence": {
+          "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+          "paragraph_index": 3,
+          "start": 51,
+          "end": 73,
+          "verified": true,
+          "context_quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+          "context_paragraph_index": 3
+        },
+        "protected_info": "实验第三步的分层维度（仓库规模、编程语言）与报告基线性能的任务，以及三步顺序。",
+        "handling_direction": "原样保留顺序词与分层维度，不删减报告要求。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-5",
+        "paragraph_index": 4,
+        "anchor_text": "与既有工作相比，本方法具有显著优势并且表现更加优异",
+        "feature_type": "comparison",
+        "observed_feature": "比较句叠加空泛强调语“显著优势”“更加优异”，未给出比较对象、指标或幅度",
+        "decision": "应修改",
+        "context_function": "空洞比较",
+        "evidence": {
+          "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+          "paragraph_index": 4,
+          "start": 0,
+          "end": 26,
+          "verified": true,
+          "context_quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+          "context_paragraph_index": 5
+        },
+        "protected_info": "研究对象的限定（真实科研仓库代码生成评测）与结论适用边界（仅适用于 Python 仓库、粒度不低于函数级）；比较表述必须指向可核对的基线与指标。",
+        "handling_direction": "删除空泛比较句，或改写为可核对比较：指明比较基线、评价指标与报告数值；不得引入原文没有的优越性结论。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-6",
+        "paragraph_index": 5,
+        "anchor_text": "不能外推到跨语言调用",
+        "feature_type": "negation",
+        "observed_feature": "否定句“不能外推到跨语言调用”限定研究结论的适用范围",
+        "decision": "应保留",
+        "context_function": "否定限定",
+        "evidence": {
+          "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+          "paragraph_index": 5,
+          "start": 0,
+          "end": 52,
+          "verified": true,
+          "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+          "context_paragraph_index": 7
+        },
+        "protected_info": "适用条件（仅适用于 Python 仓库、粒度不低于函数级）与否定的外推边界（不能外推到跨语言调用）。",
+        "handling_direction": "原样保留，不得删除否定词或放宽适用条件。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-7",
+        "paragraph_index": 6,
+        "anchor_text": "众所周知，代码质量是一个非常重要的问题",
+        "feature_type": "emphasis",
+        "observed_feature": "套话“众所周知”叠加空泛强调“非常重要”，不含具体命题、对象或证据",
+        "decision": "应修改",
+        "context_function": "无信息套话",
+        "evidence": {
+          "quote": "众所周知，代码质量是一个非常重要的问题。",
+          "paragraph_index": 6,
+          "start": 0,
+          "end": 20,
+          "verified": true,
+          "context_quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+          "context_paragraph_index": 5
+        },
+        "protected_info": "后续方法、数据与实验结论均不依赖本句；不得改动相邻段落中的条件限定与否定边界（见 P5）。",
+        "handling_direction": "整句删除，或改写为直接引出具体可测的研究问题（如真实科研仓库代码质量的可测指标）；不保留“众所周知”“非常重要”等评价词。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-8",
+        "paragraph_index": 8,
+        "anchor_text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性",
+        "feature_type": "transition",
+        "observed_feature": "总结连接词“综上所述”后接无依据的褒扬“性能优异”“可扩展性良好”，缺少对应结果",
+        "decision": "应修改",
+        "context_function": "空泛强调",
+        "evidence": {
+          "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+          "paragraph_index": 8,
+          "start": 0,
+          "end": 31,
+          "verified": true,
+          "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+          "context_paragraph_index": 7
+        },
+        "protected_info": "框架名称与待检验指标：任何性能或可扩展性表述都必须对应后文实验的具体指标与数值。",
+        "handling_direction": "删除“性能优异”“可扩展性良好”的空泛评价，改为指向具体实验结果；若结果尚未给出，只陈述待检验目标，不作优劣断言。",
+        "confidence": "high"
+      },
+      {
+        "candidate_id": "P01-9",
+        "paragraph_index": 9,
+        "anchor_text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+        "feature_type": "definition",
+        "observed_feature": "定义句“本文中，我们将……定义为……”界定核心术语“可复现性”",
+        "decision": "应保留",
+        "context_function": "定义",
+        "evidence": {
+          "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+          "paragraph_index": 9,
+          "start": 0,
+          "end": 52,
+          "verified": true,
+          "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+          "context_paragraph_index": 7
+        },
+        "protected_info": "术语“可复现性”的正式定义及其三个限定条件：同一 commit、固定依赖锁文件与随机种子、与报告一致的指标值。",
+        "handling_direction": "原样保留，不简化定义、不删减任何限定条件。",
+        "confidence": "high"
+      }
+    ],
+    "counts": {
+      "total": 9,
+      "revise": 3,
+      "keep": 6
+    }
+  },
+  "evidence": [
+    {
+      "candidate_id": "P01-1",
+      "claim": "证据边界",
+      "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+      "paragraph_index": 2,
+      "start": 27,
+      "end": 72,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-2",
+      "claim": "方法步骤",
+      "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+      "paragraph_index": 3,
+      "start": 0,
+      "end": 27,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-3",
+      "claim": "方法步骤",
+      "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+      "paragraph_index": 3,
+      "start": 28,
+      "end": 50,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-4",
+      "claim": "方法步骤",
+      "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+      "paragraph_index": 3,
+      "start": 51,
+      "end": 73,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-5",
+      "claim": "空洞比较",
+      "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+      "paragraph_index": 4,
+      "start": 0,
+      "end": 26,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-6",
+      "claim": "否定限定",
+      "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+      "paragraph_index": 5,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-7",
+      "claim": "无信息套话",
+      "quote": "众所周知，代码质量是一个非常重要的问题。",
+      "paragraph_index": 6,
+      "start": 0,
+      "end": 20,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-8",
+      "claim": "空泛强调",
+      "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+      "paragraph_index": 8,
+      "start": 0,
+      "end": 31,
+      "verified": true
+    },
+    {
+      "candidate_id": "P01-9",
+      "claim": "定义",
+      "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+      "paragraph_index": 9,
+      "start": 0,
+      "end": 52,
+      "verified": true
+    }
+  ],
+  "status": "ok",
+  "uncertainties": [
+    "P01 为自编公开开发样例，仅用于演示输入输出契约与复现流程，其判断结论不代表固定案例的评分答案。",
+    "机械校验只确认字段完整、编号覆盖与引文可回源，不验证二元判断的语义正确性。"
+  ],
+  "deliverables": {
+    "result": "result.json",
+    "judgments": "judgments.json",
+    "report": "report.md",
+    "candidates": "candidates.json",
+    "scope": "scope.json",
+    "evidence": "evidence.json",
+    "run_log": "run-log.json",
+    "manifest": "manifest.json"
+  },
+  "counts": {
+    "candidates_total": 9,
+    "judgments": 9,
+    "decisions_revise": 3,
+    "decisions_keep": 6,
+    "evidence_rows": 9,
+    "evidence_verified": 9,
+    "evidence_dangling": 0,
+    "issues": 0,
+    "paragraphs_total": 12,
+    "highlights_total": 9,
+    "artifacts": 8
+  },
+  "inputs": {
+    "input_dir": "example/cases/P01",
+    "input_file_count": 5,
+    "docx": "P01.docx",
+    "paragraphs_total": 12,
+    "highlights_total": 9,
+    "judgments_file": "judgments.json"
+  },
+  "reproducibility": {
+    "schema_version": "1.0",
+    "pipeline": [
+      "validate",
+      "evidence_anchor",
+      "assemble",
+      "manifest"
+    ],
+    "deterministic": true,
+    "clock": false,
+    "network": false,
+    "random": false
+  },
+  "outputs": {
+    "case_id": "P01",
+    "result": {
+      "policy": "form_hit_not_equal_edit_problem",
+      "judgments": [
+        {
+          "candidate_id": "P01-1",
+          "paragraph_index": 2,
+          "anchor_text": "值得注意的是",
+          "feature_type": "transition",
+          "observed_feature": "强调式过渡语“值得注意的是”引出一个具体研究缺口",
+          "decision": "应保留",
+          "context_function": "证据边界",
+          "evidence": {
+            "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+            "paragraph_index": 2,
+            "start": 27,
+            "end": 72,
+            "verified": true,
+            "context_quote": "近年来，预训练语言模型在代码生成任务上取得了明显进展。",
+            "context_paragraph_index": 2
+          },
+          "protected_info": "研究缺口的事实陈述：现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖缺乏系统测量。",
+          "handling_direction": "原样保留，不删除过渡语，不弱化该研究缺口表述。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-2",
+          "paragraph_index": 3,
+          "anchor_text": "首先",
+          "feature_type": "enumeration",
+          "observed_feature": "顺序编号词“首先”引出评测集构建这一真实实验步骤",
+          "decision": "应保留",
+          "context_function": "方法步骤",
+          "evidence": {
+            "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+            "paragraph_index": 3,
+            "start": 0,
+            "end": 27,
+            "verified": true,
+            "context_quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+            "context_paragraph_index": 3
+          },
+          "protected_info": "实验第一步（构建 1,200 个真实科研仓库的评测集）及其在三个步骤中的先后顺序。",
+          "handling_direction": "原样保留顺序词与数值 1,200，不合并、不调换步骤顺序。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-3",
+          "paragraph_index": 3,
+          "anchor_text": "其次",
+          "feature_type": "enumeration",
+          "observed_feature": "顺序编号词“其次”连接第二步标注任务",
+          "decision": "应保留",
+          "context_function": "方法步骤",
+          "evidence": {
+            "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+            "paragraph_index": 3,
+            "start": 28,
+            "end": 50,
+            "verified": true,
+            "context_quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+            "context_paragraph_index": 3
+          },
+          "protected_info": "实验第二步（标注跨文件依赖与单元测试结果的对应关系）及其顺序位置。",
+          "handling_direction": "原样保留顺序词与步骤内容，不改写为并列句。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-4",
+          "paragraph_index": 3,
+          "anchor_text": "最后",
+          "feature_type": "enumeration",
+          "observed_feature": "顺序编号词“最后”引出第三步分层报告",
+          "decision": "应保留",
+          "context_function": "方法步骤",
+          "evidence": {
+            "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+            "paragraph_index": 3,
+            "start": 51,
+            "end": 73,
+            "verified": true,
+            "context_quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+            "context_paragraph_index": 3
+          },
+          "protected_info": "实验第三步的分层维度（仓库规模、编程语言）与报告基线性能的任务，以及三步顺序。",
+          "handling_direction": "原样保留顺序词与分层维度，不删减报告要求。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-5",
+          "paragraph_index": 4,
+          "anchor_text": "与既有工作相比，本方法具有显著优势并且表现更加优异",
+          "feature_type": "comparison",
+          "observed_feature": "比较句叠加空泛强调语“显著优势”“更加优异”，未给出比较对象、指标或幅度",
+          "decision": "应修改",
+          "context_function": "空洞比较",
+          "evidence": {
+            "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+            "paragraph_index": 4,
+            "start": 0,
+            "end": 26,
+            "verified": true,
+            "context_quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+            "context_paragraph_index": 5
+          },
+          "protected_info": "研究对象的限定（真实科研仓库代码生成评测）与结论适用边界（仅适用于 Python 仓库、粒度不低于函数级）；比较表述必须指向可核对的基线与指标。",
+          "handling_direction": "删除空泛比较句，或改写为可核对比较：指明比较基线、评价指标与报告数值；不得引入原文没有的优越性结论。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-6",
+          "paragraph_index": 5,
+          "anchor_text": "不能外推到跨语言调用",
+          "feature_type": "negation",
+          "observed_feature": "否定句“不能外推到跨语言调用”限定研究结论的适用范围",
+          "decision": "应保留",
+          "context_function": "否定限定",
+          "evidence": {
+            "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+            "paragraph_index": 5,
+            "start": 0,
+            "end": 52,
+            "verified": true,
+            "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+            "context_paragraph_index": 7
+          },
+          "protected_info": "适用条件（仅适用于 Python 仓库、粒度不低于函数级）与否定的外推边界（不能外推到跨语言调用）。",
+          "handling_direction": "原样保留，不得删除否定词或放宽适用条件。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-7",
+          "paragraph_index": 6,
+          "anchor_text": "众所周知，代码质量是一个非常重要的问题",
+          "feature_type": "emphasis",
+          "observed_feature": "套话“众所周知”叠加空泛强调“非常重要”，不含具体命题、对象或证据",
+          "decision": "应修改",
+          "context_function": "无信息套话",
+          "evidence": {
+            "quote": "众所周知，代码质量是一个非常重要的问题。",
+            "paragraph_index": 6,
+            "start": 0,
+            "end": 20,
+            "verified": true,
+            "context_quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+            "context_paragraph_index": 5
+          },
+          "protected_info": "后续方法、数据与实验结论均不依赖本句；不得改动相邻段落中的条件限定与否定边界（见 P5）。",
+          "handling_direction": "整句删除，或改写为直接引出具体可测的研究问题（如真实科研仓库代码质量的可测指标）；不保留“众所周知”“非常重要”等评价词。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-8",
+          "paragraph_index": 8,
+          "anchor_text": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性",
+          "feature_type": "transition",
+          "observed_feature": "总结连接词“综上所述”后接无依据的褒扬“性能优异”“可扩展性良好”，缺少对应结果",
+          "decision": "应修改",
+          "context_function": "空泛强调",
+          "evidence": {
+            "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+            "paragraph_index": 8,
+            "start": 0,
+            "end": 31,
+            "verified": true,
+            "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+            "context_paragraph_index": 7
+          },
+          "protected_info": "框架名称与待检验指标：任何性能或可扩展性表述都必须对应后文实验的具体指标与数值。",
+          "handling_direction": "删除“性能优异”“可扩展性良好”的空泛评价，改为指向具体实验结果；若结果尚未给出，只陈述待检验目标，不作优劣断言。",
+          "confidence": "high"
+        },
+        {
+          "candidate_id": "P01-9",
+          "paragraph_index": 9,
+          "anchor_text": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+          "feature_type": "definition",
+          "observed_feature": "定义句“本文中，我们将……定义为……”界定核心术语“可复现性”",
+          "decision": "应保留",
+          "context_function": "定义",
+          "evidence": {
+            "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+            "paragraph_index": 9,
+            "start": 0,
+            "end": 52,
+            "verified": true,
+            "context_quote": "实验采用 5 折交叉验证，报告均值与 95% 置信区间；对同一提交重复运行三次，取中位数，以降低硬件波动的影响。",
+            "context_paragraph_index": 7
+          },
+          "protected_info": "术语“可复现性”的正式定义及其三个限定条件：同一 commit、固定依赖锁文件与随机种子、与报告一致的指标值。",
+          "handling_direction": "原样保留，不简化定义、不删减任何限定条件。",
+          "confidence": "high"
+        }
+      ],
+      "counts": {
+        "total": 9,
+        "revise": 3,
+        "keep": 6
+      }
+    },
+    "evidence": [
+      {
+        "candidate_id": "P01-1",
+        "claim": "证据边界",
+        "quote": "值得注意的是，现有基准多由合成题目构成，真实科研仓库中的依赖解析与测试覆盖仍缺乏系统测量。",
+        "paragraph_index": 2,
+        "start": 27,
+        "end": 72,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-2",
+        "claim": "方法步骤",
+        "quote": "首先，我们构建包含 1,200 个真实科研仓库的评测集",
+        "paragraph_index": 3,
+        "start": 0,
+        "end": 27,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-3",
+        "claim": "方法步骤",
+        "quote": "其次，标注跨文件依赖与单元测试结果的对应关系",
+        "paragraph_index": 3,
+        "start": 28,
+        "end": 50,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-4",
+        "claim": "方法步骤",
+        "quote": "最后，按仓库规模与编程语言分层报告基线性能。",
+        "paragraph_index": 3,
+        "start": 51,
+        "end": 73,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-5",
+        "claim": "空洞比较",
+        "quote": "与既有工作相比，本方法具有显著优势并且表现更加优异。",
+        "paragraph_index": 4,
+        "start": 0,
+        "end": 26,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-6",
+        "claim": "否定限定",
+        "quote": "需要说明的是，本研究结论仅适用于 Python 仓库中粒度不低于函数级的依赖推断，不能外推到跨语言调用。",
+        "paragraph_index": 5,
+        "start": 0,
+        "end": 52,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-7",
+        "claim": "无信息套话",
+        "quote": "众所周知，代码质量是一个非常重要的问题。",
+        "paragraph_index": 6,
+        "start": 0,
+        "end": 20,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-8",
+        "claim": "空泛强调",
+        "quote": "综上所述，我们提出的框架不仅性能优异，而且具有良好的可扩展性。",
+        "paragraph_index": 8,
+        "start": 0,
+        "end": 31,
+        "verified": true
+      },
+      {
+        "candidate_id": "P01-9",
+        "claim": "定义",
+        "quote": "本文中，我们将“可复现性”定义为：同一 commit 在固定依赖锁文件与随机种子下产生与报告一致的指标值",
+        "paragraph_index": 9,
+        "start": 0,
+        "end": 52,
+        "verified": true
+      }
+    ],
+    "status": "ok",
+    "uncertainties": [
+      "P01 为自编公开开发样例，仅用于演示输入输出契约与复现流程，其判断结论不代表固定案例的评分答案。",
+      "机械校验只确认字段完整、编号覆盖与引文可回源，不验证二元判断的语义正确性。"
+    ]
+  },
+  "contract_fields": [
+    "case_id",
+    "result",
+    "evidence",
+    "status",
+    "uncertainties"
+  ]
+}
